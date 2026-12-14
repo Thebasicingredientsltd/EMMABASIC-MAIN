@@ -1343,6 +1343,16 @@ window.EB_PLACES = {
       "postcode": "TN22 1AJ",
       "lat": 50.970584,
       "lng": 0.09602
+    },
+    {
+      "name": "Hartley Farm Shop & Kitchen",
+      "city": "Bradford-on-Avon",
+      "address": "Winsley",
+      "postcode": "BA15 2JB",
+      "url": "https://hartley-farm.co.uk/",
+      "phone": "01225864948",
+      "lat": 51.356741,
+      "lng": -2.287704
     }
   ],
   "gallery": {
